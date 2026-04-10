@@ -13,3 +13,4 @@ link:
 - [[Root Data Isolation from Web Servers]] — Изоляция корневых данных от веб-серверов.
 - [[Web Server Hardening & Isolation]] — Укрепление и изоляция веб-серверов.
 - [[OS Command Injection via Filename]] — Анализ рисков прямой передачи пользовательского ввода в системные вызовы и примеры уязвимого кода.
+- [[Network Sniffing & Spoofing]]

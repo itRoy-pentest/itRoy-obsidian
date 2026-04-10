@@ -14,3 +14,7 @@ link:
 - [[Search for hidden domains]] — Поиск доменов и сабдоменов.
 - [[Web application definition]] — Анализ технологий сайта.
 - [[Nmap]] — Глубокое сканирование.
+- [[ARP]]
+- [[DMZ]]
+- [[Switching table]]
+- [[Network segment]]
