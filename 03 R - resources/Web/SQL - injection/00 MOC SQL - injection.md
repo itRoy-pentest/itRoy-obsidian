@@ -5,7 +5,7 @@ tags:
   - web
 date: 2026-01-09
 time: 19:28
-link: "[[00 MOC Stepik - Белый хакер]]"
+link:
 ---
 # Contents
 ---
