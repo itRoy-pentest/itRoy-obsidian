@@ -1,0 +1,3 @@
+- [[Information Security - Fundamentals & Risk]]
+- [[SOC - Architecture, Types & Maturity Levels]]
+- [[CVE Watchlist & Pentest Bookmarks]]

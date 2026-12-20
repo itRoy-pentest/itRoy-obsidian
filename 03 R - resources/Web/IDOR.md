@@ -17,3 +17,9 @@ link:
 `https://insecure-website.com/customer_account?customer_number=132355`
 
 Если заменить `customer_number` на другой ID, можно получить доступ к чужому аккаунту.
+
+Hо если разработчик пытается это скрыть и к примеру генерирует случайный GUID (или UUID) - то это тоже не работает, поскольку можно посмотреть комментарий, оставленный на товар, после чего зайти в *CTRL + U* и найти строчку:
+`<a href="/user/profile?id=999eb821-fa32-4112-bc78-987654321xyz">Admin_Vasya</a>`
+
+После чего будет изи сделать IDOR:
+`https://insecure-website.com/myaccount?id=999eb821-fa32-4112-bc78-987654321xyz`

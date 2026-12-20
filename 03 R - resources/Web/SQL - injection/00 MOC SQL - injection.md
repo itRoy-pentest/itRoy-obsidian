@@ -17,3 +17,16 @@ link:
 - [[SQLi - Bypass IP Blocking (X-Forwarded-For)]]: Обход блокировок по IP-адресу.
 - [[SQLi - Basic True Condition ('1'='1')]]: Простейшие условия для проверки уязвимости.
 - [[SQLi - Blind Brute-force (CASE WHEN)]]: Слепые инъекции для брутфорса данных.
+- [[SQLi - Core Concepts & Commenting Out Queries]]
+- [[SQLi - UNION Attacks & Column Enumeration]]
+- [[SQLi - Database Recon (information_schema) & Concatenation]]
+- [[SQLi - Comment Syntax & Database Fingerprinting]]
+- [[SQLi - Boolean-Based Blind SQLi (Cookie, LENGTH, SUBSTRING)]]
+- [[SQLi - Time-Based Blind SQLi]]
+- [[SQLi - Out-of-Band (OAST) Blind SQLi]]
+- [[SQLi - XML Encoding WAF Bypass & Second-Order SQLi]]
+- [[SQLi - Prevention (Parameterized Queries)]]
+- [[Path Traversal & Access Control Basics]]
+- [[Authentication - 2FA Bypass (URL Replay)]]
+- [[File Upload - Web Shells Basics]]
+- [[OS Command Injection - Basics]]

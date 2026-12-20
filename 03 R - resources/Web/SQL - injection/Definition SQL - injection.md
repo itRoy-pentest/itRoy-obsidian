@@ -3,7 +3,8 @@ tags:
   - cybersecurity
   - pentest
 date: 2026-01-09
-link: "[[00 MOC Stepik - Белый хакер]]"
+link:
+  - "[[00 MOC SQL - injection]]"
 ---
 # 💉 SQL-инъекция
 ---

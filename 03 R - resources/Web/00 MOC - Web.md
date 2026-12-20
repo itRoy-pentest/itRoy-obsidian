@@ -14,3 +14,6 @@ link:
 - [[Web Server Hardening & Isolation]] — Укрепление и изоляция веб-серверов.
 - [[OS Command Injection via Filename]] — Анализ рисков прямой передачи пользовательского ввода в системные вызовы и примеры уязвимого кода.
 - [[Network Sniffing & Spoofing]]
+- [[File Upload - Static Handling & Content-Type Bypass]]
+- [[File Upload - Path Traversal & Blacklist Bypasses (.htaccess, web.config)]]
+- [[File Upload - Magic Bytes & Polyglots (exiftool)]]

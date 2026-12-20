@@ -8,7 +8,6 @@ tags:
 date: 2026-01-10
 link:
   - "[[00 MOC SQL - injection]]"
-  - "[[00 MOC Stepik - Белый хакер]]"
 ---
 # 🛠 Обход блокировок по IP (X-Forwarded-For)
 ---
